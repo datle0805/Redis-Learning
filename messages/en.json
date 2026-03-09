@@ -1,0 +1,74 @@
+{
+  "Common": {
+    "Home": "Home",
+    "Roadmap": "Roadmap",
+    "Lessons": "Lessons",
+    "Practice": "Practice",
+    "Search": "Search lessons",
+    "StartLearning": "Start learning now"
+  },
+  "Home": {
+    "Tagline": "The #1 Redis Learning Platform",
+    "Title1": "Master Redis from",
+    "Title2": "Zero to Hero",
+    "Subtitle": "Build lightning-fast applications with the world's most popular in-memory database. Structured learning path, visual explanations, and browser-based practice.",
+    "WhyRedis": "Why Choose Redis?",
+    "WhyRedisSub": "Redis is not just a cache. It's a versatile data structure server that solves complex problems with sub-millisecond latency.",
+    "LearningPath": "Learning Path",
+    "LearningPathSub": "Meticulously designed from the most basic concepts to enterprise architecture serving millions of traffic.",
+    "ViewRoadmap": "View detailed roadmap",
+    "StatsLessons": "Theory Lessons",
+    "StatsExamples": "Code Examples & Concepts",
+    "StatsLevels": "Skill Levels"
+  },
+  "Footer": {
+    "Description": "A comprehensive Redis learning platform from basic to advanced. Providing practical knowledge, clear roadmaps, and a live practice environment.",
+    "Learning": "Learning",
+    "Resources": "Resources",
+    "LearningRoadmap": "Learning Roadmap",
+    "RedisBeginner": "Redis Beginner",
+    "RedisIntermediate": "Redis Intermediate",
+    "RedisAdvanced": "Redis Advanced",
+    "CLIPractice": "CLI Emulator",
+    "Cheatsheet": "Common Commands",
+    "OfficialDocs": "Official Documentation",
+    "Copyright": "Redis Academy. A non-profit learning platform."
+  },
+  "Roadmap": {
+    "Home": "Home",
+    "LearningRoadmap": "Learning Roadmap",
+    "Title": "Master Redis Roadmap",
+    "Subtitle": "A linear learning journey designed from the most basic commands to building enterprise-level database architectures.",
+    "ProgressTitle": "Learning Progress",
+    "ProgressEmpty": "You haven't started any lessons yet.",
+    "LessonsUnit": "Lessons",
+    "Level": "Level",
+    "Lessons": "Lessons",
+    "LearnNow": "Learn now"
+  },
+  "LessonCategory": {
+    "Home": "Home",
+    "LearningRoadmap": "Roadmap",
+    "Level": "Level",
+    "Lessons": "Lessons",
+    "TotalTime": "Estimated total time",
+    "Duration": "Duration",
+    "Minutes": "minutes",
+    "Hours": "hours"
+  },
+  "LessonDetail": {
+    "Loading": "Loading lesson...",
+    "NotFound": "Oops! We cannot find this lesson. It might be under construction.",
+    "BackTo": "Back to",
+    "LessonList": "Lessons in this category",
+    "LearningRoadmap": "Learning Roadmap",
+    "ReadTime": "min read",
+    "ContentUpdating": "Content is being updated. Please check back later!",
+    "PracticeNow": "Practice Time",
+    "PracticeDesc": "Open the interactive terminal to practice what you've learned. It runs a real isolated Redis instance.",
+    "OpenTerminal": "Launch Terminal",
+    "PreviousLesson": "Previous",
+    "NextLesson": "Next",
+    "References": "References & Resources"
+  }
+}

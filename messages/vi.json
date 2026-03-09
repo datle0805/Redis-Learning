@@ -1,0 +1,73 @@
+{
+  "Common": {
+    "Home": "Trang Chủ",
+    "Roadmap": "Lộ Trình",
+    "Lessons": "Bài Học",
+    "Practice": "Thực Hành",
+    "Search": "Tìm kiếm bài học",
+    "StartLearning": "Bắt đầu học ngay"
+  },
+  "Home": {
+    "Tagline": "Nền tảng học tập Redis số 1",
+    "Title1": "Master Redis từ",
+    "Title2": "Zero đến Hero",
+    "Subtitle": "Xây dựng ứng dụng siêu tốc với in-memory database phổ biến nhất thế giới. Lộ trình học bài bản, giải thích trực quan và thực hành ngay trên trình duyệt.",
+    "WhyRedis": "Tại sao chọn Redis?",
+    "WhyRedisSub": "Redis không chỉ là cache. Nó là một cấu trúc dữ liệu đa năng giúp giải quyết nhiều bài toán phức tạp với độ trễ siêu thấp.",
+    "LearningPath": "Lộ trình học tập",
+    "LearningPathSub": "Được thiết kế tỉ mỉ từ những khái niệm cơ bản nhất đến kiến trúc hệ thống phục vụ hàng triệu traffic.",
+    "ViewRoadmap": "Xem chi tiết lộ trình",
+    "StatsLessons": "Bài học lý thuyết",
+    "StatsExamples": "Ví dụ & Khái niệm Code",
+    "StatsLevels": "Cấp độ kỹ năng"
+  },
+  "Footer": {
+    "Description": "Nền tảng học tập Redis toàn diện từ cơ bản đến nâng cao. Cung cấp kiến thức thực tiễn, lộ trình rõ ràng và môi trường thực hành trực tiếp.",
+    "Learning": "Học Tập",
+    "Resources": "Tài Nguyên",
+    "LearningRoadmap": "Lộ trình học",
+    "RedisBeginner": "Redis Cơ bản",
+    "RedisIntermediate": "Redis Trung cấp",
+    "RedisAdvanced": "Redis Nâng cao",
+    "CLIPractice": "Trình giả lập CLI",
+    "Cheatsheet": "Các lệnh phổ biến",
+    "OfficialDocs": "Tài liệu chính thức",
+    "Copyright": "Redis Academy. Nền tảng học tập phi lợi nhuận."
+  },
+  "Roadmap": {
+    "Home": "Trang chủ",
+    "LearningRoadmap": "Lộ trình học tập",
+    "Title": "Lộ trình chinh phục Redis",
+    "Subtitle": "Hành trình học tập được thiết kế tuyến tính từ những lệnh cơ bản nhất đến việc xây dựng kiến trúc database cấp độ enterprise.",
+    "ProgressTitle": "Tiến trình học tập",
+    "ProgressEmpty": "Bạn chưa bắt đầu bài học nào.",
+    "LessonsUnit": "Bài",
+    "Level": "Cấp độ",
+    "Lessons": "Bài học",
+    "LearnNow": "Học ngay"
+  },
+  "LessonCategory": {
+    "Home": "Trang chủ",
+    "LearningRoadmap": "Lộ trình",
+    "Level": "Cấp độ",
+    "Lessons": "Bài học",
+    "TotalTime": "Tổng thời lượng ước tính",
+    "Duration": "Thời lượng",
+    "Minutes": "phút"
+  },
+  "LessonDetail": {
+    "Loading": "Đang tải bài học...",
+    "NotFound": "Rất tiếc! Không tìm thấy bài học này hoặc nội dung đang được cập nhật.",
+    "BackTo": "Quay lại",
+    "LessonList": "Danh sách bài học",
+    "LearningRoadmap": "Lộ trình học",
+    "ReadTime": "phút đọc",
+    "ContentUpdating": "Nội dung đang được cập nhật. Bạn vui lòng quay lại sau!",
+    "PracticeNow": "Thực hành ngay",
+    "PracticeDesc": "Mở terminal tương tác để áp dụng ngay những gì vừa học. Nó giả lập một tiến trình Redis thực thụ.",
+    "OpenTerminal": "Khởi chạy Terminal",
+    "PreviousLesson": "Bài trước",
+    "NextLesson": "Bài tiếp theo",
+    "References": "Tài liệu tham khảo"
+  }
+}
